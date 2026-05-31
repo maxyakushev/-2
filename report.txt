@@ -1,0 +1,272 @@
+ОТЧЕТ ПО АНАЛИЗУ ДАННЫХ
+Размерность данных: строк - 110, столбцов - 21
+
+Типы данных по столбцам
+Столбец 'Unnamed: 0': тип int64
+Столбец 'Team': тип str
+Столбец 'Player': тип str
+Столбец 'Opponent': тип str
+Столбец 'Position': тип str
+Столбец 'Champion': тип str
+Столбец 'Kills': тип int64
+Столбец 'Deaths': тип int64
+Столбец 'Assists': тип int64
+Столбец 'Creep Score': тип int64
+Столбец 'Gold Earned': тип int64
+Столбец 'Champion Damage Share': тип float64
+Столбец 'Kill Participation': тип float64
+Столбец 'Wards Placed': тип int64
+Столбец 'Wards Destroyed': тип int64
+Столбец 'Ward Interactions': тип int64
+Столбец 'Dragons For': тип int64
+Столбец 'Dragons Against': тип int64
+Столбец 'Barons For': тип int64
+Столбец 'Barons Against': тип int64
+Столбец 'Result': тип str
+
+Пропущенные значения
+Столбец 'Unnamed: 0': 0 пропусков
+Столбец 'Team': 0 пропусков
+Столбец 'Player': 0 пропусков
+Столбец 'Opponent': 0 пропусков
+Столбец 'Position': 0 пропусков
+Столбец 'Champion': 0 пропусков
+Столбец 'Kills': 0 пропусков
+Столбец 'Deaths': 0 пропусков
+Столбец 'Assists': 0 пропусков
+Столбец 'Creep Score': 0 пропусков
+Столбец 'Gold Earned': 0 пропусков
+Столбец 'Champion Damage Share': 0 пропусков
+Столбец 'Kill Participation': 0 пропусков
+Столбец 'Wards Placed': 0 пропусков
+Столбец 'Wards Destroyed': 0 пропусков
+Столбец 'Ward Interactions': 0 пропусков
+Столбец 'Dragons For': 0 пропусков
+Столбец 'Dragons Against': 0 пропусков
+Столбец 'Barons For': 0 пропусков
+Столбец 'Barons Against': 0 пропусков
+Столбец 'Result': 0 пропусков
+
+Статистика по признакам
+Числовой столбец 'Unnamed: 0':
+  Среднее: 105.78
+  Медиана: 100.50
+  Стандартное отклонение: 63.09
+
+Текстовый столбец 'Team':
+  Уникальные значения: ['GS', 'UOL', 'C9', 'DFM', 'BYG', 'HLE', 'INF', 'PCE', 'LNG', 'RED']
+  Частота:
+    BYG: 14 раз
+    UOL: 13 раз
+    INF: 13 раз
+    GS: 12 раз
+    C9: 12 раз
+    HLE: 12 раз
+    LNG: 10 раз
+    DFM: 9 раз
+    PCE: 9 раз
+    RED: 6 раз
+
+Текстовый столбец 'Player':
+  Уникальные значения: ['Crazy', 'Mojito', 'Nomanz', 'Argonavt', 'Zergsting', 'Fudge', 'Steal', 'Perkz', 'Pk', 'Husha', 'Doggo', 'Kino', 'Boss', 'Yutapon', 'Gaeng', 'Willer', 'Solidsnake', 'Chovy', 'Cody', 'Deft', 'Whitelotus', 'Vsta', 'Ackerman', 'Vizicsacsi', 'Babip', 'Icon', 'Tally', 'Violet', 'Iwandy', 'Aladoric', 'Buggax', 'Guigo', 'Jojo', 'Ale', 'Tarzan', 'Zven', 'Alive', 'Vulcan', 'Zersting', 'Santas', 'Bolulu', 'Aria', 'Blaber', 'Maoan', 'Morgan', 'Grevthar', 'Ahahacik', 'Titan', 'Liang']
+  Частота:
+    Kino: 5 раз
+    Nomanz: 4 раз
+    Fudge: 4 раз
+    Chovy: 4 раз
+    Iwandy: 4 раз
+    Mojito: 3 раз
+    Zergsting: 3 раз
+    Steal: 3 раз
+    Doggo: 3 раз
+    Boss: 3 раз
+    Gaeng: 3 раз
+    Willer: 3 раз
+    Solidsnake: 3 раз
+    Cody: 3 раз
+    Whitelotus: 3 раз
+    Vsta: 3 раз
+    Ackerman: 3 раз
+    Aladoric: 3 раз
+    Jojo: 3 раз
+    Tarzan: 3 раз
+    Vulcan: 3 раз
+    Crazy: 2 раз
+    Argonavt: 2 раз
+    Perkz: 2 раз
+    Husha: 2 раз
+    Yutapon: 2 раз
+    Tally: 2 раз
+    Violet: 2 раз
+    Ale: 2 раз
+    Zven: 2 раз
+    Alive: 2 раз
+    Santas: 2 раз
+    Maoan: 2 раз
+    Ahahacik: 2 раз
+    Pk: 1 раз
+    Deft: 1 раз
+    Vizicsacsi: 1 раз
+    Babip: 1 раз
+    Icon: 1 раз
+    Buggax: 1 раз
+    Guigo: 1 раз
+    Zersting: 1 раз
+    Bolulu: 1 раз
+    Aria: 1 раз
+    Blaber: 1 раз
+    Morgan: 1 раз
+    Grevthar: 1 раз
+    Titan: 1 раз
+    Liang: 1 раз
+
+Текстовый столбец 'Opponent':
+  Уникальные значения: ['UOL', 'GS', 'DFM', 'C9', 'BYG', 'INF', 'HLE', 'LNG', 'PCE', 'RED']
+  Частота:
+    UOL: 14 раз
+    BYG: 14 раз
+    DFM: 12 раз
+    HLE: 12 раз
+    LNG: 11 раз
+    GS: 10 раз
+    C9: 10 раз
+    PCE: 10 раз
+    INF: 9 раз
+    RED: 8 раз
+
+Текстовый столбец 'Position':
+  Уникальные значения: ['Top', 'Jungle', 'Mid', 'Adc', 'Support']
+  Частота:
+    Support: 33 раз
+    Jungle: 21 раз
+    Mid: 21 раз
+    Adc: 18 раз
+    Top: 17 раз
+
+Текстовый столбец 'Champion':
+  Уникальные значения: ['Gwen', 'Talon', 'Leblanc', 'Ezreal', 'Rakan', 'Irelia', 'Xin Zhao', 'Sylas', 'Kennen', 'Jarvan', 'Bard', 'Braum', 'Jayce', 'Orianna', 'Miss Fortune', 'Leona', 'Lee Sin', 'Azir', 'Zoe', 'Amumu', 'Gangplank', 'Zed', 'Galio', 'Camille', 'Jax', 'Qiyana', 'Tryndamere', 'Karma', 'Thresh', 'Wukong', 'Nautilus', 'Lucian', 'Nami', 'Malphite', 'Yone', 'Taliyah', 'Twisted Fate', 'Aphelios', 'Gragas', 'Lulu', 'Tristana', 'Rell', 'Sion', 'Lillia', 'Kalista', 'Graves', 'Tahm Kench', 'Draven']
+  Частота:
+    Leona: 9 раз
+    Rakan: 7 раз
+    Ezreal: 6 раз
+    Sylas: 6 раз
+    Miss Fortune: 6 раз
+    Lee Sin: 6 раз
+    Amumu: 6 раз
+    Xin Zhao: 5 раз
+    Leblanc: 3 раз
+    Braum: 3 раз
+    Jayce: 3 раз
+    Azir: 3 раз
+    Talon: 2 раз
+    Irelia: 2 раз
+    Kennen: 2 раз
+    Jarvan: 2 раз
+    Orianna: 2 раз
+    Zoe: 2 раз
+    Camille: 2 раз
+    Qiyana: 2 раз
+    Wukong: 2 раз
+    Lucian: 2 раз
+    Taliyah: 2 раз
+    Gwen: 1 раз
+    Bard: 1 раз
+    Gangplank: 1 раз
+    Zed: 1 раз
+    Galio: 1 раз
+    Jax: 1 раз
+    Tryndamere: 1 раз
+    Karma: 1 раз
+    Thresh: 1 раз
+    Nautilus: 1 раз
+    Nami: 1 раз
+    Malphite: 1 раз
+    Yone: 1 раз
+    Twisted Fate: 1 раз
+    Aphelios: 1 раз
+    Gragas: 1 раз
+    Lulu: 1 раз
+    Tristana: 1 раз
+    Rell: 1 раз
+    Sion: 1 раз
+    Lillia: 1 раз
+    Kalista: 1 раз
+    Graves: 1 раз
+    Tahm Kench: 1 раз
+    Draven: 1 раз
+
+Числовой столбец 'Kills':
+  Среднее: 2.11
+  Медиана: 1.00
+  Стандартное отклонение: 2.19
+
+Числовой столбец 'Deaths':
+  Среднее: 2.70
+  Медиана: 3.00
+  Стандартное отклонение: 1.73
+
+Числовой столбец 'Assists':
+  Среднее: 5.95
+  Медиана: 5.00
+  Стандартное отклонение: 4.24
+
+Числовой столбец 'Creep Score':
+  Среднее: 176.55
+  Медиана: 189.00
+  Стандартное отклонение: 107.33
+
+Числовой столбец 'Gold Earned':
+  Среднее: 10261.90
+  Медиана: 9768.50
+  Стандартное отклонение: 3247.45
+
+Числовой столбец 'Champion Damage Share':
+  Среднее: 0.18
+  Медиана: 0.18
+  Стандартное отклонение: 0.10
+
+Числовой столбец 'Kill Participation':
+  Среднее: 0.61
+  Медиана: 0.62
+  Стандартное отклонение: 0.18
+
+Числовой столбец 'Wards Placed':
+  Среднее: 22.82
+  Медиана: 14.00
+  Стандартное отклонение: 18.61
+
+Числовой столбец 'Wards Destroyed':
+  Среднее: 9.11
+  Медиана: 8.00
+  Стандартное отклонение: 5.49
+
+Числовой столбец 'Ward Interactions':
+  Среднее: 31.93
+  Медиана: 23.00
+  Стандартное отклонение: 21.21
+
+Числовой столбец 'Dragons For':
+  Среднее: 1.99
+  Медиана: 2.00
+  Стандартное отклонение: 1.39
+
+Числовой столбец 'Dragons Against':
+  Среднее: 2.14
+  Медиана: 2.00
+  Стандартное отклонение: 1.34
+
+Числовой столбец 'Barons For':
+  Среднее: 0.53
+  Медиана: 0.00
+  Стандартное отклонение: 0.67
+
+Числовой столбец 'Barons Against':
+  Среднее: 0.53
+  Медиана: 0.00
+  Стандартное отклонение: 0.62
+
+Текстовый столбец 'Result':
+  Уникальные значения: ['W', 'L']
+  Частота:
+    L: 59 раз
+    W: 51 раз
